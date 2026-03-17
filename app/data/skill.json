@@ -1,0 +1,6 @@
+{
+  "languages": ["C#", "JavaScript", "TypeScript"],
+  "frameworks": [".NET", ".NET Core", "ReactJS", "NestJS"],
+  "databases": ["SQL Server", "Postgres", "SQL"],
+  "tools": ["Node.js", "Git", "Azure", "Bootstrap", "Tailwind", "Material UI"]
+}

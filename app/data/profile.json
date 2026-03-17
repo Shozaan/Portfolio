@@ -1,0 +1,11 @@
+{
+  "name": "SUJAN SHRESTHA",
+  "title": "Software Engineer",
+  "summary": "Passionate and dedicated software developer with more than 5 years of experience in programming. Proficient in React.js, Node.js, C#, .NET Framework, .NET Core with a strong background in developing web applications, APIs, and SaaS platforms.",
+  "location": "Kathmandu, Nepal",
+  "contact": {
+    "email": "you@example.com",
+    "website": "https://example.com",
+    "linkedin": "https://linkedin.com"
+  }
+}

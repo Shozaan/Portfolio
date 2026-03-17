@@ -1,0 +1,58 @@
+[
+  {
+    "name": "MySecondTeacher",
+    "description": "Global e-learning platform for Cambridge and national curricula.",
+    "technologies": ["React", "Node.js", "TypeScript"],
+    "responsibilities": [
+      "Built interactive video, quizzes, and eBook modules.",
+      "Integrated REST APIs and role-based authentication.",
+      "Improved performance for multi-country and multi-device deployments."
+    ]
+  },
+  {
+    "name": "Jelajah Ilmu",
+    "description": "Academic platform aligned with Indonesia’s Merdeka Curriculum.",
+    "technologies": ["React", "TypeScript", "Node.js", "PostgreSQL"],
+    "responsibilities": [
+      "Developed dynamic eBook and quiz modules.",
+      "Implemented content management and test generation features.",
+      "Designed localization and scalable architecture for thousands of users."
+    ]
+  },
+  {
+    "name": "HomeSchool.asia",
+    "description": "Home learners platform for Cambridge IGCSE and AS/A Levels.",
+    "technologies": ["React", "Redux"],
+    "responsibilities": [
+      "Built interactive learning dashboards and progress tracking.",
+      "Integrated support chat and analytics."
+    ]
+  },
+  {
+    "name": "Kung Fu Quiz",
+    "description": "Interactive video-based quiz platform for students and teachers.",
+    "technologies": ["React", "YouTube API", "Node.js", "PostgreSQL"],
+    "responsibilities": [
+      "Implemented annotation quiz tools with YouTube APIs.",
+      "Built analytics dashboards and quiz-management modules."
+    ]
+  },
+  {
+    "name": "Alston Digital",
+    "description": "Digital learning platform for global schools with interactive eBooks.",
+    "technologies": ["React", "Next.js", "Node.js", "PostgreSQL"],
+    "responsibilities": [
+      "Built scalable learning interfaces and school dashboards.",
+      "Developed backend services for content ingestion and search."
+    ]
+  },
+  {
+    "name": "LawToolBox",
+    "description": "Legal management tool for law firms.",
+    "technologies": ["React", ".NET", "SQL Server"],
+    "responsibilities": [
+      "Developed case management features and authentication.",
+      "Improved security and compliance features."
+    ]
+  }
+]

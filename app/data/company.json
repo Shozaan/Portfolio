@@ -1,0 +1,27 @@
+[
+  {
+    "company": "InnovateTech",
+    "location": "Kathmandu, Nepal",
+    "role": "Senior Software Engineer",
+    "period": "Jan 2022 - Present",
+    "responsibilities": [
+      "Develop and maintain large-scale React applications for ed-tech.",
+      "Refactored and optimized React codebases with TypeScript and monorepos.",
+      "Implemented offline capabilities using IndexedDB and PWAs.",
+      "Built backend APIs with Node.js and Express and managed MongoDB and PostgreSQL.",
+      "Integrated WebRTC and Socket.io for real-time communication."
+    ]
+  },
+  {
+    "company": "Avishkaram Technology",
+    "location": "Kathmandu, Nepal",
+    "role": "Software Developer",
+    "period": "Sep 2019 - Dec 2021",
+    "responsibilities": [
+      "Developed enterprise web applications using C#, ASP.NET MVC, and .NET Core.",
+      "Designed SQL Server databases and implemented authentication using ASP.NET Identity.",
+      "Built and consumed RESTful APIs and supported frontend integration.",
+      "Contributed to migration from .NET Framework to .NET Core and deployed on Azure."
+    ]
+  }
+]
